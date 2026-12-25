@@ -88,7 +88,7 @@ The dashboard includes the following visualizations:
 
 **Dashboard Screenshot:**
 
-[Dashboard Screenshot](nabila_hasna_rif'ati_Zmz2_dicoding-dashboard.png)
+![Jaya Jaya Institut Student Performance Dashboard](nabila_hasna_rif'ati_Zmz2_dicoding-dashboard.png)
 
 ## Conclusion
 
