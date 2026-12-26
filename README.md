@@ -75,6 +75,9 @@ Predicted dropout risk distribution.
 Students with high predicted dropout risk.
 
 Predicted dropout risk by age group.
+![Jaya Jaya Institut Student Performance Dashboard](nabila_hasna_rif'ati_Zmz2_dicoding-dashboard-1.png)
+![Jaya Jaya Institut Student Performance Dashboard](nabila_hasna_rif'ati_Zmz2_dicoding-dashboard-2.png)
+![Jaya Jaya Institut Student Performance Dashboard](nabila_hasna_rif'ati_Zmz2_dicoding-dashboard-3.png)
 
 2. Streamlit Early Warning System
 
